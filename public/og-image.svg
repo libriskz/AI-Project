@@ -1,0 +1,17 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#0B1020"/>
+  <g opacity="0.35">
+    <path d="M0 80H1200M0 160H1200M0 240H1200M0 320H1200M0 400H1200M0 480H1200M0 560H1200" stroke="#F8FAFC" stroke-opacity="0.12"/>
+    <path d="M120 0V630M240 0V630M360 0V630M480 0V630M600 0V630M720 0V630M840 0V630M960 0V630M1080 0V630" stroke="#F8FAFC" stroke-opacity="0.12"/>
+  </g>
+  <circle cx="260" cy="120" r="280" fill="#4F46E5" fill-opacity="0.32"/>
+  <circle cx="1010" cy="520" r="260" fill="#06B6D4" fill-opacity="0.24"/>
+  <rect x="710" y="120" width="330" height="330" rx="36" fill="#0F172A" fill-opacity="0.82" stroke="#F8FAFC" stroke-opacity="0.12"/>
+  <rect x="742" y="158" width="120" height="22" rx="11" fill="#06B6D4" fill-opacity="0.45"/>
+  <rect x="742" y="214" width="266" height="64" rx="18" fill="#F8FAFC" fill-opacity="0.08"/>
+  <rect x="742" y="302" width="124" height="90" rx="18" fill="#4F46E5" fill-opacity="0.25"/>
+  <rect x="884" y="302" width="124" height="90" rx="18" fill="#06B6D4" fill-opacity="0.2"/>
+  <text x="96" y="248" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="72" font-weight="700">AI-Helpdesk</text>
+  <text x="96" y="324" fill="#F8FAFC" font-family="Inter, Arial, sans-serif" font-size="46" font-weight="600">Первая линия поддержки бизнеса</text>
+  <text x="96" y="390" fill="#CBD5E1" font-family="Inter, Arial, sans-serif" font-size="28">Автоматизация обращений, заявок и клиентского сервиса</text>
+</svg>
